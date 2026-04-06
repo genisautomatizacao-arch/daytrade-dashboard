@@ -1,0 +1,77 @@
+[
+  {
+    "id": "1775433750431",
+    "title": "Full Stack Developer (Next.js/Node)",
+    "company": "MetaGames Studio",
+    "location": "Remoto",
+    "salary": "R$ 12.000 - R$ 18.000",
+    "type": "Full-time",
+    "postedAt": "2026-04-06T00:02:30.431Z",
+    "url": "https://lever.co/metagames/123",
+    "source": "Lever",
+    "verified": true,
+    "description": "Vaga verificada pela FILÓ IA. Buscamos alguém apaixonado por desenvolvimento ágil e React.",
+    "skills": [
+      "Next.js",
+      "Node.js",
+      "MongoDB",
+      "Prisma"
+    ]
+  },
+  {
+    "id": "1",
+    "title": "Senior Frontend Developer",
+    "company": "TechNova Solutions",
+    "location": "Remoto (Brasil)",
+    "salary": "R$ 15.000 - R$ 22.000",
+    "type": "Full-time",
+    "postedAt": "2026-04-05T20:00:00Z",
+    "url": "https://gupy.io/example-job-1",
+    "source": "Gupy",
+    "verified": true,
+    "description": "Buscamos um desenvolvedor Sênior com sólida experiência em React, Next.js e Tailwind CSS para liderar o desenvolvimento da nossa nova plataforma.",
+    "skills": [
+      "React",
+      "Next.js",
+      "Tailwind",
+      "TypeScript"
+    ]
+  },
+  {
+    "id": "2",
+    "title": "UX/UI Designer Pro",
+    "company": "DesignSphere",
+    "location": "São Paulo, SP (Híbrido)",
+    "salary": "R$ 10.000 - R$ 14.000",
+    "type": "PJ",
+    "postedAt": "2026-04-05T18:30:00Z",
+    "url": "https://linkedin.com/jobs/example-2",
+    "source": "LinkedIn",
+    "verified": true,
+    "description": "Oportunidade para Designers que amam Glassmorphism e interfaces limpas. Venha revolucionar a experiência do usuário em nossos produtos.",
+    "skills": [
+      "Figma",
+      "Design System",
+      "Prototipagem"
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Backend Engineer (Go)",
+    "company": "FastAPI Core",
+    "location": "Remoto",
+    "salary": "R$ 18.000 - R$ 25.000",
+    "type": "Full-time",
+    "postedAt": "2026-04-05T21:15:00Z",
+    "url": "https://greenhouse.io/fastapi/3",
+    "source": "Greenhouse",
+    "verified": true,
+    "description": "Estamos expandindo nosso time de infraestrutura. Experiência com Go e Kubernetes é essencial.",
+    "skills": [
+      "Go",
+      "Kubernetes",
+      "gRPC",
+      "Docker"
+    ]
+  }
+]
