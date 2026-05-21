@@ -1,0 +1,5 @@
+[
+  {"timestamp": "2024-01-01T12:00:00Z", "profit": 150, "probability": 85},
+  {"timestamp": "2024-01-01T12:01:00Z", "profit": 200, "probability": 88},
+  {"timestamp": "2024-01-01T12:02:00Z", "profit": 180, "probability": 90}
+]

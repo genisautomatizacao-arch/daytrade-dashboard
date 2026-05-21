@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daytrade Dashboard</title>
+  <link rel="stylesheet" href="index.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <!-- Chart.js CDN (latest) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>📈 Daytrade Dashboard</h1>
+  </header>
+  <main>
+    <section class="card">
+      <h2>Probabilidade de Entrada</h2>
+      <div id="probability" class="value">--%</div>
+    </section>
+    <section class="card">
+      <h2>Acertividade do Robô</h2>
+      <div id="accuracy" class="value">--%</div>
+    </section>
+    <section class="card">
+      <h2>Última Operação</h2>
+      <div id="lastTrade" class="value">--</div>
+    </section>
+    <section class="card chart-card">
+      <h2>Histórico de Lucro (R$)</h2>
+      <canvas id="profitChart" width="400" height="200"></canvas>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
